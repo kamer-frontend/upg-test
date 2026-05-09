@@ -1,0 +1,81 @@
+:root {
+  --vt-c-divider-dark-2: rgba(84, 84, 84, 0.48);
+
+  --bg-root: #050811;
+  --bg-panel: #0a1428;
+  --sidebar-w: 232px;
+
+  --accent: #4a94ff;
+  --accent-soft: rgba(74, 148, 255, 0.18);
+  --accent-2: #1f3a78;
+
+  --text-strong: #f2f7ff;
+  --stroke: rgba(120, 160, 220, 0.16);
+
+  --section-gap: 64px;
+
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: rgba(226, 234, 255, 0.88);
+  background: var(--bg-root);
+  line-height: 1.55;
+  font-family:
+    'Segoe UI Variable',
+    'Segoe UI',
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Helvetica Neue',
+    sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+:focus-visible {
+  outline: 2px solid rgba(120, 190, 255, 0.85);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: rgba(74, 148, 255, 0.35);
+}
+
+a {
+  color: inherit;
+}
+
+.muted {
+  color: rgba(210, 222, 250, 0.58);
+}
